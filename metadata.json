@@ -1,0 +1,6 @@
+{
+  "name": "Network Toolkit",
+  "description": "A comprehensive local network utility and monitor to discover devices, view network topology, inspect Wi-Fi details, perform ping & DNS diagnostics, and track trusted hosts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
